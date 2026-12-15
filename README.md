@@ -2,7 +2,7 @@
   <img src="docs/banner.png" alt="STRUCTIVA ARMA" width="100%">
 </p>
 
-# STRUCTIVA ARMA 1.0
+# STRUCTIVA ARMA 1.0.2
 
 **Vérification et ferraillage des éléments en béton armé selon le RPA 2024 et le BAEL** — voiles, linteaux, poteaux et poutres, avec note de calcul Word.
 
@@ -10,7 +10,7 @@
 
 ## Télécharger
 
-➡️ **[STRUCTIVA_ARMA_Setup_v1.0.exe](https://github.com/hammoumorsli/STRUCTIVA-ARMA/releases/latest)** (page des *Releases*)
+➡️ **[STRUCTIVA_ARMA_Setup_v1.0.2.exe](https://github.com/hammoumorsli/STRUCTIVA-ARMA/releases/latest)** (page des *Releases*)
 
 1. Téléchargez l'installateur et lancez-le.
 2. Si Windows SmartScreen affiche un avertissement : **« Plus d'infos »** puis **« Exécuter quand même »**.
